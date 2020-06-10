@@ -11,3 +11,17 @@ menu[menu.length-1].children.push({name: 'I am the first child'});
 menu[menu.length-1].children.push({name: 'I am the last child', click: function() {alert('i am being clicked, help!');}});
 engine.gui.createMenubar(menu);
 ```
+
+
+# Dialog
+A dialog is an obtrusive graphical logic control which require input from the user to proceed.
+
+### Example
+```javascript
+engine.gui.createDialog({
+    caption: 'Create new file',
+    content: 'Are you sure you want to create a new file? Any unsaved changes will be lost.',
+    actions: ['Cancel', 'Create new']});
+```
+### Params
+*test*
