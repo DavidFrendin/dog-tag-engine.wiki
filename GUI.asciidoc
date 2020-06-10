@@ -23,5 +23,6 @@ engine.gui.createDialog({
     content: 'Are you sure you want to create a new file? Any unsaved changes will be lost.',
     actions: ['Cancel', 'Create new']});
 ```
+
 ### Params
 *test*
