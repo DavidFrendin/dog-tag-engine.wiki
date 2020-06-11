@@ -24,5 +24,12 @@ engine.gui.createDialog({
     actions: ['Cancel', 'Create new']});
 ```
 
-### Params
-*test*
+### API
+*Method*
+GUI.createDialog
+
+*params*
+* *caption* - optional, sets a header element for the dialog
+* *content* - the dialog body content. scrolls if the content takes up more than 20vh.
+* *actions* - optional, array of strings representing button choices for the dialog. Defaults to 'Ok'.
+* *clickToDismiss* - optional, boolean representing if clicking outside of the modal should close it. Defaults to false.
