@@ -8,6 +8,20 @@ The aesthetics of the DTE GUI is based on "flat design 2.0" or "almost flat desi
 
 # Basic inputs
 ## Buttons
+Buttons are among the most basic input elements. It provides the end-user with an action, which is expressed by the end-user by clicking on it.
+
+Buttons are flat on the same plane as its container and normally have no background, the context in which the button appears should be sufficient in UX terms to explain for the end-user its interactive purpose.
+
+Buttons can be distinct, which should make it forcefully clear that it's separate in meaning or severity from other nearby similar elements, by inverting its background and foreground colors.
+
+An example of distinct buttons: You have a white container with some bread-text and two buttons. One button dismisses the container, and one button will permanently delete resources. The dismiss-button as a normal button will appear unobtrusive and blend with the other elements and background. The distinct action button will contrast next to the dismiss-button as a filled square shape, drawing the end-users attention.
+
+### Example
+```html
+<button class="dte-button" anim="ripple">I'm a basic button</button>
+<button class="dte-button dte-distinct" anim="ripple">And I'm a distinct button</button>
+```
+
 
 # Commands, menus & navs
 ## Menubar
