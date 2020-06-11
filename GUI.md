@@ -6,7 +6,11 @@ The goal is to provide sufficient graphical elements to meet most needs while pr
 The aesthetics of the DTE GUI is based on "flat design 2.0" or "almost flat design", with a balanced minimalistic approach - providing visual feedback while avoiding visual noise.
 
 
-# Menubar
+# Basic inputs
+## Buttons
+
+# Commands, menus & navs
+## Menubar
 A menubar is a graphical control element which contains drop-down menus.
 
 ### Example
@@ -20,8 +24,9 @@ menu[menu.length-1].children.push({name: 'I am the last child', click: function(
 engine.gui.createMenubar(menu);
 ```
 
+# Notification & engagement
 
-# Dialog
+## Dialog
 A dialog is an obtrusive graphical logic control which require input from the user to proceed. The dialog is a purely graphical element and does not block the executing thread.
 
 ### Example
