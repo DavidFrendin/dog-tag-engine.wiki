@@ -62,6 +62,25 @@ GUI.createDialog
 * *clickToDismiss* - optional, boolean representing if clicking outside of the modal should close it. Defaults to false.
 
 
+## Alert
+Alert is a shortcut for Dialog, that creates a simple dialog with only content.
+
+### Example
+```javascript
+engine.gui.alert('Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.');
+```
+
+### API
+*Method*
+GUI.createDialog
+
+*params*
+* *caption* - optional, sets a header element for the dialog
+* *content* - the dialog body content. scrolls if the content takes up more than 20vh.
+* *actions* - optional, array of strings representing button choices for the dialog. Defaults to 'Ok'.
+* *clickToDismiss* - optional, boolean representing if clicking outside of the modal should close it. Defaults to false.
+
+
 # Effects
 GUI effects are support functions for the various DTE GUI elements. It's mostly internal features but could be used in a broader context.
 
